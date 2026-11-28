@@ -26,7 +26,7 @@
 ## Earlier work
 
 - **[Dealership management system](https://github.com/Jessplayz2021/Dealership-management-system)** (Python): a terminal dealership simulator with customers, warranty checks and repair questionnaires.
-- **[JS Network Scanner](https://github.com/Jessplayz2021/JS-Network-Scanner)** (Python, in progress): finds nearby Wi-Fi networks and devices on your own network.
+- **[JS Network Tool](https://github.com/Jessplayz2021/JS-Network-Scanner)** (Python, in progress): a desktop app that shows your current connection and checks TCP ports on a host. Wi-Fi scanning and device discovery are next.
 - **[Airline booking system](https://github.com/Jessplayz2021/Python_airline_booking_system)** (Python): my first project, written at 16.
 
 ## Tools
