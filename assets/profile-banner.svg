@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" role="img" aria-labelledby="title desc">
+  <title id="title">Jess Bradford — JS SPEC</title>
+  <desc id="desc">Software engineering, DevOps and local-first tools.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#27342f" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#141b19"/>
+      <stop offset="1" stop-color="#0b0f0e"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="998" height="258" rx="22" fill="url(#fade)" stroke="#34463d" stroke-width="2"/>
+  <rect x="710" y="17" width="266" height="226" rx="14" fill="url(#grid)" opacity=".8"/>
+  <path d="M766 48h150l-93 141H681" fill="none" stroke="#00cc6a" stroke-width="1.5" opacity=".35"/>
+  <path d="M838 48h96l-93 141h-96" fill="none" stroke="#00cc6a" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+  <path d="M905 48h47l-93 141h-47" fill="none" stroke="#00cc6a" stroke-width="8" stroke-linecap="round"/>
+  <rect x="36" y="37" width="48" height="48" rx="11" fill="#00cc6a"/>
+  <text x="60" y="70" fill="#101613" font-size="25" font-weight="900" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">JS</text>
+  <text x="100" y="68" fill="#9eb7a9" font-size="17" font-weight="700" letter-spacing="3" font-family="Arial, Helvetica, sans-serif">JS SPEC // ENGINEERING</text>
+  <text x="36" y="149" fill="#f3f7f5" font-size="62" font-weight="800" font-family="Arial, Helvetica, sans-serif">Jess Bradford</text>
+  <text x="39" y="188" fill="#a7bab0" font-size="24" font-family="Arial, Helvetica, sans-serif">Software development · DevOps · Local-first tools</text>
+  <rect x="38" y="220" width="8" height="8" rx="4" fill="#00cc6a"/>
+  <text x="59" y="229" fill="#00cc6a" font-size="15" font-weight="700" letter-spacing="2" font-family="Arial, Helvetica, sans-serif">BUILD. TEST. IMPROVE.</text>
+</svg>
